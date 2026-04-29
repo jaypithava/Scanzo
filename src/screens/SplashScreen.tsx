@@ -36,7 +36,7 @@ const SplashScreen: React.FC<SplashScreenProps> = ({ navigation }) => {
   return (
     <View style={[styles.container, { backgroundColor: colors.primary }]}>
       <Text style={styles.logo}>🍽️</Text>
-      <Text style={styles.title}>Scanzo</Text>
+      <Text style={styles.title}>Restaurant QR Ordering</Text>
       <Text style={styles.subtitle}>Scan. Order. Enjoy.</Text>
       <ActivityIndicator
         size="large"

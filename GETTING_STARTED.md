@@ -1,6 +1,6 @@
-# 🚀 Getting Started with Scanzo
+# 🚀 Getting Started with Restaurant QR Ordering System
 
-Welcome to Scanzo! This guide will help you get started quickly.
+Welcome to the Restaurant QR Ordering System! This guide will help you get started quickly.
 
 ## 📋 What You Get
 
@@ -252,16 +252,16 @@ Start with mock data, then:
 ## 📞 Support
 
 ### Documentation
-- 📚 Full docs at [docs.scanzo.com](https://docs.scanzo.com)
+- 📚 Full documentation available
 - 📖 API reference in [API_DOCUMENTATION.md](API_DOCUMENTATION.md)
 
 ### Community
-- 💬 Discord: [discord.gg/scanzo](https://discord.gg/scanzo)
-- 🐛 Issues: [github.com/scanzo/issues](https://github.com/scanzo/issues)
+- 💬 Discord: [YOUR_DISCORD_INVITE]
+- 🐛 Issues: [YOUR_GITHUB_ISSUES]
 
 ### Direct Support
-- 📧 Email: support@scanzo.com
-- 🎫 Support tickets: [support.scanzo.com](https://support.scanzo.com)
+- 📧 Email: [YOUR_SUPPORT_EMAIL]
+- 🎫 Support tickets: [YOUR_SUPPORT_URL]
 
 ## 🎉 Ready to Start?
 
@@ -273,4 +273,4 @@ Choose your path:
 
 ---
 
-**Welcome to Scanzo! Let's build something amazing! 🚀**
+**Welcome to the Restaurant QR Ordering System! Let's build something amazing! 🚀**

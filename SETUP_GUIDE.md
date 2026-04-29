@@ -1,6 +1,6 @@
-# 📖 Scanzo Setup Guide
+# 📖 Restaurant QR Ordering System - Setup Guide
 
-Complete step-by-step guide to get Scanzo running on your machine.
+Complete step-by-step guide to get the Restaurant QR Ordering System running on your machine.
 
 ## Table of Contents
 1. [Prerequisites](#prerequisites)
@@ -61,7 +61,7 @@ export PATH=$PATH:$ANDROID_HOME/platform-tools
 
 ### 1. Clone or Extract Project
 ```bash
-cd /path/to/scanzo
+cd /path/to/restaurant-qr-ordering
 ```
 
 ### 2. Install Dependencies
@@ -92,7 +92,7 @@ cd ..
 ```
 
 #### 2. Configure Signing
-- Open `ios/Scanzo.xcworkspace` in Xcode
+- Open `ios/RestaurantQROrdering.xcworkspace` in Xcode (or the iOS workspace file)
 - Select project in navigator
 - Go to "Signing & Capabilities"
 - Select your Team
@@ -183,7 +183,7 @@ cp .env.example .env
 ```env
 PORT=3000
 NODE_ENV=development
-MONGODB_URI=mongodb://localhost:27017/scanzo
+MONGODB_URI=mongodb://localhost:27017/restaurant_qr
 JWT_SECRET=change-this-to-a-random-secret-key
 JWT_EXPIRE=7d
 CORS_ORIGIN=http://localhost:3000,http://localhost:19000
@@ -308,7 +308,7 @@ npm run android
 ### 2. Test Flow
 1. Open mobile app
 2. Login with demo credentials:
-   - Email: `demo@scanzo.com`
+   - Email: `demo@example.com`
    - Password: `password123`
 3. Scan QR code (use simulator button)
 4. Browse menu
@@ -402,7 +402,7 @@ cd android && ./gradlew clean && cd ..
 If you encounter issues:
 1. Check this guide thoroughly
 2. Search existing issues
-3. Contact support: support@scanzo.com
+3. Contact support: [YOUR_SUPPORT_EMAIL]
 
 ---
 

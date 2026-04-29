@@ -24,12 +24,12 @@ export const STORAGE_KEYS = {
 
 // App Configuration
 export const APP_CONFIG = {
-  APP_NAME: 'Scanzo',
+  APP_NAME: 'Restaurant QR Ordering',
   APP_VERSION: '1.0.0',
-  SUPPORT_EMAIL: 'support@scanzo.com',
-  SUPPORT_PHONE: '+1-234-567-8900',
-  TERMS_URL: 'https://scanzo.com/terms',
-  PRIVACY_URL: 'https://scanzo.com/privacy',
+  SUPPORT_EMAIL: '[YOUR_SUPPORT_EMAIL]',
+  SUPPORT_PHONE: '[YOUR_PHONE_NUMBER]',
+  TERMS_URL: '[YOUR_TERMS_URL]',
+  PRIVACY_URL: '[YOUR_PRIVACY_URL]',
 };
 
 // Pagination

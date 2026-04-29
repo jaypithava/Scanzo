@@ -32,7 +32,7 @@ const LoginScreen: React.FC<LoginScreenProps> = ({ navigation }) => {
   const { login, isLoading } = useAuthStore();
   const colors = Colors[colorScheme];
 
-  const [email, setEmail] = useState('demo@scanzo.com');
+  const [email, setEmail] = useState('demo@example.com');
   const [password, setPassword] = useState('password123');
   const [errors, setErrors] = useState<{ email?: string; password?: string }>({});
 

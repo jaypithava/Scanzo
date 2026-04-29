@@ -1,6 +1,6 @@
 # ✨ Features Overview
 
-Complete list of features included in Scanzo.
+Complete list of features included in the Restaurant QR Ordering System.
 
 ## 📱 Mobile App Features
 

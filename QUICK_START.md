@@ -1,6 +1,6 @@
 # ⚡ Quick Start Guide
 
-Get Scanzo running in 5 minutes!
+Get the Restaurant QR Ordering System running in 5 minutes!
 
 ## Prerequisites Check
 
@@ -68,7 +68,7 @@ npm run android
 ### Mobile App
 1. App opens automatically
 2. Login with:
-   - Email: `demo@scanzo.com`
+   - Email: `demo@example.com`
    - Password: `password123`
 3. Click "Scan QR Code"
 4. Click "Simulate Scan" button
@@ -123,8 +123,8 @@ npm start -- --reset-cache
 
 ## Need Help?
 
-- 📧 Email: support@scanzo.com
-- 💬 Discord: https://discord.gg/scanzo
+- 📧 Email: [YOUR_SUPPORT_EMAIL]
+- 💬 Discord: [YOUR_DISCORD_INVITE]
 - 📚 Full Setup Guide: [SETUP_GUIDE.md](SETUP_GUIDE.md)
 
 ---

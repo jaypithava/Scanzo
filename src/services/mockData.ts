@@ -8,9 +8,9 @@ import { Category, MenuItem, Order, OrderStatus, Restaurant, User } from '../typ
 // Mock User Data
 export const mockUser: User = {
   id: '1',
-  email: 'demo@scanzo.com',
+  email: 'demo@example.com',
   name: 'John Doe',
-  phone: '+1-234-567-8900',
+  phone: '+1-555-0100',
   avatar: 'https://i.pravatar.cc/150?img=12',
   createdAt: new Date().toISOString(),
 };

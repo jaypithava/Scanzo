@@ -1,4 +1,4 @@
-# 🍽️ Scanzo - Restaurant QR Ordering System
+# 🍽️ Restaurant QR Ordering System
 
 **Production-Ready React Native Starter Kit**
 
@@ -42,7 +42,7 @@ A complete, commercial-grade restaurant ordering system with QR code scanning, r
 ## 🏗️ Architecture
 
 ```
-scanzo/
+restaurant-qr-ordering/
 ├── src/                          # React Native Mobile App
 │   ├── components/               # Reusable UI components
 │   │   ├── Button.tsx
@@ -106,7 +106,7 @@ scanzo/
 
 ## 🚀 Quick Start
 
-**New to Scanzo?** Start here: **[GETTING_STARTED.md](GETTING_STARTED.md)**
+**New to this project?** Start here: **[GETTING_STARTED.md](GETTING_STARTED.md)**
 
 ### 5-Minute Demo
 ```bash
@@ -146,10 +146,10 @@ npm run ios  # or npm run android
 - **[CONTRIBUTING.md](CONTRIBUTING.md)** - Contribution guidelines
 - **[CHANGELOG.md](CHANGELOG.md)** - Version history
 
-## �📱 Demo Credentials
+## 📱 Demo Credentials
 
 **Mobile App:**
-- Email: `demo@scanzo.com`
+- Email: `demo@example.com`
 - Password: `password123`
 
 **Admin Dashboard:**
@@ -221,7 +221,7 @@ PUT    /api/users/profile         # Update profile
 ```env
 PORT=3000
 NODE_ENV=development
-MONGODB_URI=mongodb://localhost:27017/scanzo
+MONGODB_URI=mongodb://localhost:27017/restaurant_qr
 JWT_SECRET=your-secret-key
 JWT_EXPIRE=7d
 ```
@@ -332,9 +332,9 @@ This is a **Commercial Starter Kit**. Purchase includes:
 
 ## 🤝 Support
 
-- 📧 Email: support@scanzo.com
-- 📚 Documentation: [docs.scanzo.com](https://docs.scanzo.com)
-- 💬 Discord: [Join our community](https://discord.gg/scanzo)
+- 📧 Email: [YOUR_SUPPORT_EMAIL]
+- 📚 Documentation: [YOUR_DOCS_URL]
+- 💬 Discord: [YOUR_DISCORD_INVITE]
 
 ## 🎓 What You Get
 
@@ -361,7 +361,7 @@ This is a **Commercial Starter Kit**. Purchase includes:
 - ✅ Analytics dashboard
 - ✅ Order management
 
-## 🔥 Why Choose Scanzo?
+## 🔥 Why Choose This Template?
 
 1. **Production-Ready** - Not a tutorial, actual production code
 2. **Clean Architecture** - Scalable, maintainable codebase

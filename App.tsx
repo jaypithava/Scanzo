@@ -1,5 +1,5 @@
 /**
- * Scanzo - Restaurant QR Ordering App
+ * Restaurant QR Ordering System
  * Production-ready React Native starter kit
  * 
  * @format

@@ -1,4 +1,4 @@
-# 📊 Current Status - Scanzo Project
+# 📊 Current Status - Restaurant QR Ordering System
 
 **Last Updated:** Just Now
 **Your System:** macOS with Node.js v24.10.0
@@ -72,7 +72,7 @@ curl http://localhost:3000/health
 ```bash
 curl -X POST http://localhost:3000/api/auth/login \
   -H "Content-Type: application/json" \
-  -d '{"email":"demo@scanzo.com","password":"password123"}'
+  -d '{"email":"demo@example.com","password":"password123"}'
 ```
 
 ---
@@ -271,7 +271,7 @@ npm install
 
 ## 🎊 Congratulations!
 
-**Your Scanzo project is running successfully!**
+**Your Restaurant QR Ordering System is running successfully!**
 
 **Backend:** ✅ http://localhost:3000
 **Admin:** ✅ http://localhost:3001

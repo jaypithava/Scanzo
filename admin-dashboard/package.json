@@ -1,7 +1,7 @@
 {
-  "name": "scanzo-admin",
+  "name": "restaurant-qr-admin",
   "version": "1.0.0",
-  "description": "Admin Dashboard for Scanzo Restaurant Management",
+  "description": "Admin Dashboard for Restaurant QR Ordering System",
   "private": true,
   "scripts": {
     "dev": "vite",
